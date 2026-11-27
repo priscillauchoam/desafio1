@@ -9,7 +9,7 @@ df_covid = pd.read_csv('vacinacao_corrigido.csv', sep=',')
 
 st.title("DASHVACINA: Um Dashboard sobre os Dados de Vacinação")
 
-df['date'] = pd.to_datetime(df['date'])
+f['date'] = pd.to_datetime(df['date'])
 
 fig1 = px.line(df, x = 'date', 
 y = 'total_vaccinations',
